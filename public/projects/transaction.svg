@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 300" role="img">
+  <title>A terminal view of order processing and the read endpoint benchmark.</title>
+  <rect width="600" height="300" fill="#aebfbd"/>
+  <rect x="51" y="39" width="504" height="234" rx="10" fill="#37453f25"/>
+  <rect x="48" y="33" width="504" height="234" rx="10" fill="#213732"/>
+  <circle cx="63" cy="46" r="2.5" fill="#b3b7a9"/>
+  <circle cx="72" cy="46" r="2.5" fill="#b3b7a9"/>
+  <circle cx="81" cy="46" r="2.5" fill="#b3b7a9"/>
+  <text x="86" y="62" font-size="13" font-family="Arial,sans-serif" fill="#c6d8c5">txn / inventory</text>
+  <rect x="71" y="77" width="459" height="1" rx="0" fill="#597069"/>
+  <text x="74" y="116" font-size="22" font-family="Arial,sans-serif" fill="#c6d6a8" font-weight="bold">POST</text>
+  <text x="148" y="116" font-size="23" font-family="monospace" fill="#f0eee2">/ orders</text>
+  <text x="75" y="153" font-size="12" font-family="monospace" fill="#b5cbb5" font-weight="bold">BEGIN</text>
+  <text x="155" y="153" font-size="14" font-family="Arial,sans-serif" fill="#e0e6d9">Open transaction</text>
+  <text x="75" y="180" font-size="12" font-family="monospace" fill="#b5cbb5" font-weight="bold">LOCK</text>
+  <text x="155" y="180" font-size="14" font-family="Arial,sans-serif" fill="#e0e6d9">Reserve inventory row</text>
+  <text x="75" y="207" font-size="12" font-family="monospace" fill="#b5cbb5" font-weight="bold">COMMIT</text>
+  <text x="155" y="207" font-size="14" font-family="Arial,sans-serif" fill="#e0e6d9">Record order &amp; stock movement</text>
+  <rect x="72" y="225" width="452" height="26" rx="4" fill="#334c45"/>
+  <text x="83" y="243" font-size="12" font-family="monospace" fill="#d6e6c7">READ ENDPOINT    /    p95 66.54 ms</text>
+</svg>

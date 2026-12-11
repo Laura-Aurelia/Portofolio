@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 300" role="img">
+  <title>A storefront mockup with woven product tiles and a shopping cart.</title>
+  <rect width="600" height="300" fill="#c9ad99"/>
+  <rect x="53" y="38" width="500" height="235" rx="10" fill="#37453f25"/>
+  <rect x="50" y="32" width="500" height="235" rx="10" fill="#fbfaf4"/>
+  <circle cx="65" cy="45" r="2.5" fill="#b3b7a9"/>
+  <circle cx="74" cy="45" r="2.5" fill="#b3b7a9"/>
+  <circle cx="83" cy="45" r="2.5" fill="#b3b7a9"/>
+  <text x="72" y="84" font-size="26" font-family="Georgia,serif" fill="#534438">Rumah Kreatif Toba</text>
+  <text x="452" y="80" font-size="13" font-family="Arial,sans-serif" fill="#314b45">Cart  (1)</text>
+  <rect x="71" y="98" width="456" height="1" rx="0" fill="#cbd4ca"/>
+  <text x="72" y="122" font-size="11" font-family="Arial,sans-serif" fill="#726e60" font-weight="bold">CRAFT COLLECTION</text>
+  <rect x="73" y="135" width="98" height="62" rx="4" fill="#925447"/>
+  <path d="m73 148 8 13 -8 13 8 12" fill="none" stroke="#f6ecd099" stroke-width="2"/>
+  <path d="m90 148 8 13 -8 13 8 12" fill="none" stroke="#f6ecd099" stroke-width="2"/>
+  <path d="m107 148 8 13 -8 13 8 12" fill="none" stroke="#f6ecd099" stroke-width="2"/>
+  <path d="m124 148 8 13 -8 13 8 12" fill="none" stroke="#f6ecd099" stroke-width="2"/>
+  <path d="m141 148 8 13 -8 13 8 12" fill="none" stroke="#f6ecd099" stroke-width="2"/>
+  <path d="m158 148 8 13 -8 13 8 12" fill="none" stroke="#f6ecd099" stroke-width="2"/>
+  <rect x="183" y="135" width="98" height="62" rx="4" fill="#65786f"/>
+  <path d="m183 148 8 13 -8 13 8 12" fill="none" stroke="#f6ecd099" stroke-width="2"/>
+  <path d="m200 148 8 13 -8 13 8 12" fill="none" stroke="#f6ecd099" stroke-width="2"/>
+  <path d="m217 148 8 13 -8 13 8 12" fill="none" stroke="#f6ecd099" stroke-width="2"/>
+  <path d="m234 148 8 13 -8 13 8 12" fill="none" stroke="#f6ecd099" stroke-width="2"/>
+  <path d="m251 148 8 13 -8 13 8 12" fill="none" stroke="#f6ecd099" stroke-width="2"/>
+  <path d="m268 148 8 13 -8 13 8 12" fill="none" stroke="#f6ecd099" stroke-width="2"/>
+  <rect x="293" y="135" width="98" height="62" rx="4" fill="#bd935b"/>
+  <path d="m293 148 8 13 -8 13 8 12" fill="none" stroke="#f6ecd099" stroke-width="2"/>
+  <path d="m310 148 8 13 -8 13 8 12" fill="none" stroke="#f6ecd099" stroke-width="2"/>
+  <path d="m327 148 8 13 -8 13 8 12" fill="none" stroke="#f6ecd099" stroke-width="2"/>
+  <path d="m344 148 8 13 -8 13 8 12" fill="none" stroke="#f6ecd099" stroke-width="2"/>
+  <path d="m361 148 8 13 -8 13 8 12" fill="none" stroke="#f6ecd099" stroke-width="2"/>
+  <path d="m378 148 8 13 -8 13 8 12" fill="none" stroke="#f6ecd099" stroke-width="2"/>
+  <rect x="404" y="134" width="121" height="111" rx="4" fill="#ede6d9"/>
+  <text x="414" y="160" font-size="19" font-family="Georgia,serif" fill="#56473b">Your cart</text>
+  <rect x="415" y="172" width="98" height="1" rx="0" fill="#cbd4ca"/>
+  <text x="415" y="193" font-size="11" font-family="Arial,sans-serif" fill="#314b45">Woven textile</text>
+  <rect x="414" y="208" width="99" height="24" rx="4" fill="#665649"/>
+  <text x="431" y="224" font-size="12" font-family="Arial,sans-serif" fill="#fff9ed">Checkout</text>
+  <text x="74" y="218" font-size="13" font-family="Arial,sans-serif" fill="#314b45">Textiles</text>
+  <text x="184" y="218" font-size="13" font-family="Arial,sans-serif" fill="#314b45">Accessories</text>
+  <text x="294" y="218" font-size="13" font-family="Arial,sans-serif" fill="#314b45">Homewares</text>
+</svg>

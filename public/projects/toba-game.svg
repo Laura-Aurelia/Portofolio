@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 300" role="img">
+  <title>A landscape quiz screen inspired by the Batak Toba culture game.</title>
+  <rect width="600" height="300" fill="#aabdb3"/>
+  <rect x="59" y="52" width="482" height="196" rx="22" fill="#37473e"/>
+  <rect x="67" y="60" width="466" height="180" rx="16" fill="#eee8d1"/>
+  <rect x="81" y="76" width="263" height="148" rx="8" fill="#d7dfce"/>
+  <g clip-path="url(#lake)">
+  <defs>
+  <clipPath id="lake">
+  <rect x="81" y="76" width="263" height="148" rx="8"/>
+  </clipPath>
+  </defs>
+  <circle cx="277" cy="103" r="16" fill="#e6c888"/>
+  <path d="M84 164 148 115 184 140 244 82 305 147 359 103 430 167Z" fill="#95a792" stroke="none" stroke-width="1"/>
+  <path d="M84 172 159 141 223 165 298 127 371 147 430 124V181H84Z" fill="#607f70" stroke="none" stroke-width="1"/>
+  <path d="M81 172Q164 160 230 174T344 170V224H81Z" fill="#7faaa5" stroke="none" stroke-width="1"/>
+  <path d="M91 190q45 -10 90 0t100 0" fill="none" stroke="#d2e1cc" stroke-width="2"/>
+  </g>
+  <text x="359" y="105" font-size="12" font-family="Arial,sans-serif" fill="#60705f" font-weight="bold">CULTURE QUIZ</text>
+  <text x="359" y="143" font-size="29" font-family="Georgia,serif" fill="#374d40">Explore</text>
+  <text x="359" y="172" font-size="26" font-family="Georgia,serif" fill="#374d40">Batak Toba</text>
+  <rect x="359" y="191" width="133" height="28" rx="14" fill="#506954"/>
+  <text x="380" y="210" font-size="13" font-family="Arial,sans-serif" fill="#faf8e9">Start a quiz</text>
+</svg>

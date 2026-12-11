@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 300" role="img">
+  <title>A hotel staff dashboard with a room reservation calendar.</title>
+  <rect width="600" height="300" fill="#d1bd9f"/>
+  <rect x="45" y="40" width="516" height="231" rx="10" fill="#37453f25"/>
+  <rect x="42" y="34" width="516" height="231" rx="10" fill="#fbfaf4"/>
+  <circle cx="57" cy="47" r="2.5" fill="#b3b7a9"/>
+  <circle cx="66" cy="47" r="2.5" fill="#b3b7a9"/>
+  <circle cx="75" cy="47" r="2.5" fill="#b3b7a9"/>
+  <rect x="43" y="63" width="130" height="201" rx="0" fill="#435348"/>
+  <text x="56" y="97" font-size="25" font-family="Georgia,serif" fill="#fff6de">Purnama</text>
+  <text x="57" y="137" font-size="13" font-family="Arial,sans-serif" fill="#e2e3cf">Reservations</text>
+  <text x="57" y="167" font-size="13" font-family="Arial,sans-serif" fill="#e2e3cf">Rooms</text>
+  <text x="57" y="197" font-size="13" font-family="Arial,sans-serif" fill="#e2e3cf">Restaurant</text>
+  <text x="194" y="99" font-size="26" font-family="Georgia,serif" fill="#4b473e">Reservation board</text>
+  <text x="263" y="133" font-size="10" font-family="Arial,sans-serif" fill="#696e62">MON</text>
+  <text x="318" y="133" font-size="10" font-family="Arial,sans-serif" fill="#696e62">TUE</text>
+  <text x="373" y="133" font-size="10" font-family="Arial,sans-serif" fill="#696e62">WED</text>
+  <text x="428" y="133" font-size="10" font-family="Arial,sans-serif" fill="#696e62">THU</text>
+  <text x="483" y="133" font-size="10" font-family="Arial,sans-serif" fill="#696e62">FRI</text>
+  <rect x="193" y="145" width="345" height="1" rx="0" fill="#cbd4ca"/>
+  <text x="196" y="166" font-size="12" font-family="Arial,sans-serif" fill="#314b45">01</text>
+  <rect x="262" y="150" width="112" height="22" rx="4" fill="#cbd6bd"/>
+  <rect x="193" y="177" width="345" height="1" rx="0" fill="#cbd4ca"/>
+  <text x="196" y="198" font-size="12" font-family="Arial,sans-serif" fill="#314b45">02</text>
+  <rect x="314" y="182" width="152" height="22" rx="4" fill="#d3bdb1"/>
+  <rect x="193" y="209" width="345" height="1" rx="0" fill="#cbd4ca"/>
+  <text x="196" y="230" font-size="12" font-family="Arial,sans-serif" fill="#314b45">03</text>
+  <rect x="284" y="214" width="126" height="22" rx="4" fill="#dcd9be"/>
+</svg>

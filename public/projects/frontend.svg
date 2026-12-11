@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 300" role="img">
+  <title>A flower shop mobile catalogue alongside a school information portal.</title>
+  <rect width="600" height="300" fill="#c6bcc0"/>
+  <rect x="179" y="57" width="356" height="195" rx="10" fill="#37453f25"/>
+  <rect x="176" y="51" width="356" height="195" rx="10" fill="#fbfaf4"/>
+  <circle cx="191" cy="64" r="2.5" fill="#b3b7a9"/>
+  <circle cx="200" cy="64" r="2.5" fill="#b3b7a9"/>
+  <circle cx="209" cy="64" r="2.5" fill="#b3b7a9"/>
+  <text x="198" y="98" font-size="13" font-family="Arial,sans-serif" fill="#4f6c67" font-weight="bold">SMAN 1</text>
+  <text x="198" y="127" font-size="26" font-family="Georgia,serif" fill="#405950">Siantar Narumonda</text>
+  <rect x="198" y="141" width="308" height="1" rx="0" fill="#cbd4ca"/>
+  <rect x="198" y="155" width="99" height="71" rx="4" fill="#b9cbbb"/>
+  <path d="m202 207 28-33 19 20 20-13 26 27Z" fill="#829d8c" stroke="none" stroke-width="1"/>
+  <text x="310" y="174" font-size="16" font-family="Arial,sans-serif" fill="#466054" font-weight="bold">School news</text>
+  <text x="310" y="198" font-size="12" font-family="Arial,sans-serif" fill="#314b45">Announcements</text>
+  <text x="310" y="217" font-size="12" font-family="Arial,sans-serif" fill="#314b45">Photo gallery</text>
+  <rect x="67" y="27" width="131" height="251" rx="16" fill="#30413923"/>
+  <rect x="64" y="22" width="131" height="251" rx="16" fill="#37423c"/>
+  <rect x="68" y="26" width="123" height="243" rx="13" fill="#f8f0ed"/>
+  <rect x="114.5" y="27" width="30" height="5" rx="3" fill="#37423c"/>
+  <text x="76" y="65" font-size="18" font-family="Georgia,serif" fill="#795460">Eleven Florist</text>
+  <rect x="77" y="82" width="103" height="93" rx="5" fill="#e7d6d8"/>
+  <ellipse cx="128" cy="117" rx="8" ry="13" transform="rotate(0 128 127)" fill="#b77782"/>
+  <ellipse cx="128" cy="117" rx="8" ry="13" transform="rotate(60 128 127)" fill="#b77782"/>
+  <ellipse cx="128" cy="117" rx="8" ry="13" transform="rotate(120 128 127)" fill="#b77782"/>
+  <ellipse cx="128" cy="117" rx="8" ry="13" transform="rotate(180 128 127)" fill="#b77782"/>
+  <ellipse cx="128" cy="117" rx="8" ry="13" transform="rotate(240 128 127)" fill="#b77782"/>
+  <ellipse cx="128" cy="117" rx="8" ry="13" transform="rotate(300 128 127)" fill="#b77782"/>
+  <circle cx="128" cy="127" r="7" fill="#e2bf78"/>
+  <text x="78" y="201" font-size="18" font-family="Georgia,serif" fill="#795460">Bouquets</text>
+  <rect x="77" y="220" width="103" height="27" rx="13" fill="#916773"/>
+  <text x="96" y="237" font-size="12" font-family="Arial,sans-serif" fill="#fff">View cart</text>
+</svg>

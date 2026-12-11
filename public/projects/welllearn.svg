@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 300" role="img">
+  <title>Two mobile screens showing a wellness check-in and a study timer.</title>
+  <rect width="600" height="300" fill="#c3cbb7"/>
+  <rect x="135" y="24" width="153" height="262" rx="16" fill="#30413923"/>
+  <rect x="132" y="19" width="153" height="262" rx="16" fill="#37423c"/>
+  <rect x="136" y="23" width="145" height="254" rx="13" fill="#f7f5eb"/>
+  <rect x="193.5" y="24" width="30" height="5" rx="3" fill="#37423c"/>
+  <rect x="308" y="38" width="151" height="250" rx="16" fill="#30413923"/>
+  <rect x="305" y="33" width="151" height="250" rx="16" fill="#37423c"/>
+  <rect x="309" y="37" width="143" height="242" rx="13" fill="#e7e9dc"/>
+  <rect x="365.5" y="38" width="30" height="5" rx="3" fill="#37423c"/>
+  <text x="149" y="59" font-size="16" font-family="Arial,sans-serif" fill="#566756" font-weight="bold">WellLearn</text>
+  <text x="149" y="98" font-size="19" font-family="Georgia,serif" fill="#314b45">How are you</text>
+  <text x="149" y="121" font-size="19" font-family="Georgia,serif" fill="#314b45">feeling today?</text>
+  <circle cx="165" cy="157" r="14" fill="#e6cfa6"/>
+  <circle cx="161" cy="154" r="1.3" fill="#424b44"/>
+  <circle cx="169" cy="154" r="1.3" fill="#424b44"/>
+  <path d="M161 160q4 4 8 0" fill="none" stroke="#424b44" stroke-width="1"/>
+  <circle cx="205" cy="157" r="14" fill="#c5d4b9"/>
+  <circle cx="201" cy="154" r="1.3" fill="#424b44"/>
+  <circle cx="209" cy="154" r="1.3" fill="#424b44"/>
+  <path d="M201 160q4 4 8 0" fill="none" stroke="#424b44" stroke-width="1"/>
+  <circle cx="245" cy="157" r="14" fill="#d4c6ce"/>
+  <circle cx="241" cy="154" r="1.3" fill="#424b44"/>
+  <circle cx="249" cy="154" r="1.3" fill="#424b44"/>
+  <path d="M241 160q4 4 8 0" fill="none" stroke="#424b44" stroke-width="1"/>
+  <rect x="149" y="202" width="118" height="31" rx="14" fill="#536951"/>
+  <text x="175" y="222" font-size="13" font-family="Arial,sans-serif" fill="#fff">Check in</text>
+  <text x="326" y="74" font-size="16" font-family="Arial,sans-serif" fill="#536951" font-weight="bold">Smart Study</text>
+  <circle cx="380" cy="148" r="48" fill="none" stroke="#a5b598" stroke-width="5"/>
+  <text x="344" y="157" font-size="30" font-family="Georgia,serif" fill="#435745">25:00</text>
+  <text x="344" y="238" font-size="12" font-family="Arial,sans-serif" fill="#314b45">Focus session</text>
+</svg>
