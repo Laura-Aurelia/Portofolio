@@ -43,6 +43,7 @@ export const projects = [
   },
   {
     name: 'TOBA Educational Mobile Game', side: 'B', type: 'Cultural Exploration Game Research',
+    posters: [{ file: 'toba-game.webp', alt: 'Game Toba educational mobile game poster showing Batak Toba culture exploration, trivia screens, design process, and tools', width: 1024, height: 682 }],
     mockup: '/projects/toba-game.svg', mockupAlt: 'Batak Toba cultural exploration quiz',
     screenshot: '', screenshotAlt: '', githubUrl: '', designUrl: '',
     tech: 'Unity 6 · C# · Go · PostgreSQL · Figma', role: 'Student Research Assistant · Institut Teknologi Del',
